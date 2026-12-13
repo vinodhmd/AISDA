@@ -24,6 +24,7 @@ const PORTAL_NAV: Record<Portal, string[]> = {
     "Repository Mapping",
     "AI Service",
     "AI Configuration",
+    "PDF Scanner",
     "Environments",
     "Runner Configuration",
     "Audit Logs",
@@ -37,6 +38,7 @@ const PORTAL_NAV: Record<Portal, string[]> = {
     "Development Tasks",
     "Code Workspace",
     "AI Service",
+    "PDF Scanner",
     "Test Strategy",
     "Test Scenarios/Cases",
     "Automation Scripts",
@@ -53,20 +55,22 @@ const PORTAL_NAV: Record<Portal, string[]> = {
     "Execution Results",
     "Defects & Traceability",
     "AI Service",
+    "PDF Scanner",
     "Reports",
   ],
 };
 
-export type PortalSection = "dashboard" | "profile" | "ai" | "ai-configuration";
+export type PortalSection = "dashboard" | "profile" | "ai" | "ai-configuration" | "pdf-scanner";
 
 const NAV_SECTIONS: Partial<Record<string, PortalSection>> = {
   Dashboard: "dashboard",
   "My Dashboard": "dashboard",
   "AI Service": "ai",
   "AI Configuration": "ai-configuration",
+  "PDF Scanner": "pdf-scanner",
 };
 
-const VISIBLE_NAV_ITEMS = new Set(["Dashboard", "My Dashboard", "AI Service", "AI Configuration", "System Settings"]);
+const VISIBLE_NAV_ITEMS = new Set(["Dashboard", "My Dashboard", "AI Service", "AI Configuration", "PDF Scanner", "System Settings"]);
 
 function sectionHref(portal: Portal, section: PortalSection) {
   return section === "dashboard" ? `/${portal}` : `/${portal}/${section}`;
