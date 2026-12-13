@@ -80,9 +80,9 @@ The demo-user command is allowed only when `DJANGO_DEBUG=1`. It creates or reset
 
 | Username | Default password | Portal |
 | --- | --- | --- |
-| `admin` | `Admin@AISDA2026` | `/admin` |
-| `standard` | `Standard@AISDA2026` | `/workspace` |
-| `viewer` | `Viewer@AISDA2026` | `/view` |
+| `admin` | `Admin` | `/admin` |
+| `standard` | `Standard` | `/workspace` |
+| `viewer` | `Viewer` | `/view` |
 
 Override demo passwords with `AISDA_DEMO_ADMIN_PASSWORD`, `AISDA_DEMO_STANDARD_PASSWORD`, and `AISDA_DEMO_VIEWER_PASSWORD`.
 
